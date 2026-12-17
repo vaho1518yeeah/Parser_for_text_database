@@ -25,8 +25,8 @@
 
 1. **Клонируйте репозиторий или скачайте архив:**
    ```bash
-   git clone https://github.com
-   cd имя-репозитория
+   git clone https://github.com/vaho1518yeeah/Parser_for_text_database/edit/main/README.md
+   cd Parser_for_text_database
    ```
 
 2. **Установите зависимости:**
