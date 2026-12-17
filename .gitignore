@@ -1,0 +1,5 @@
+core/
+*.session
+*.session-journal
+__pycache__/
+gen_test/
