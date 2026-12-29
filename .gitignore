@@ -3,3 +3,7 @@ core/
 *.session-journal
 __pycache__/
 gen_test/
+
+Text_parser.spec
+
+build

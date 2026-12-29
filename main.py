@@ -95,6 +95,7 @@ def parser_for_textDB():
 
 if __name__ == "__main__":
     parser_for_textDB()
+    end = input("Нажмите любую клавишу чтобы выйти")
 
         
         
