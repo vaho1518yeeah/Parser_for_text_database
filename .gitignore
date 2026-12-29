@@ -4,6 +4,8 @@ core/
 __pycache__/
 gen_test/
 
-Text_parser.spec
+txt_parser.spec
 
 build
+
+dist
